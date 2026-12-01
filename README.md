@@ -2,7 +2,7 @@
 
 **Museum-grade tactile hardware art packs engineered with real-world mechanical precision.**
 
-<img width="1672" height="941" alt="Illuminated PCB & Jewel Indicator UI Suite — Board 01" src="https://github.com" />
+![Illuminated PCB & Jewel Indicator UI Suite — Board 01](Wheelbuilder_LED_01_Vintage_Olive_Green_Gold.png)
 
 Designed for dashboards, audio racks, simulators, indie games, and custom web interfaces, every component is cleanly contour-trimmed in straight-alpha `RGBA8` sRGB `.png` format and paired with script-free, measured-geometry `.svg` vector hitboxes, structured `JSON` manifests, and per-file `SHA-256` verification.
 

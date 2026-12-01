@@ -1,6 +1,7 @@
 # Retro Classic Software — Illuminated PCB & Jewel Indicator UI Suite (V1.2)
 
 **Museum-grade tactile hardware art packs engineered with real-world mechanical precision.**
+<img width="1672" height="941" alt="Wheelbuilder_LED_01_Vintage_Olive_Green_Gold" src="https://github.com/user-attachments/assets/24930484-fd03-4a88-8814-568a91308470" />
 
 Built under the **Wheelbuilder V1.2 Canonical Manufacturing Standard**, this collection delivers crisp, straight-alpha `RGBA8` sRGB hardware components paired with measured-geometry `.svg` vector hitboxes and JSON coordinate manifests—designed for dashboards, audio racks, indie games, simulators, and custom web interfaces.
 

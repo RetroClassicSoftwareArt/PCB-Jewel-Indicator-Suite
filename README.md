@@ -1,3 +1,5 @@
+[![Retro Classic Software — Premium Digital Art Collections](RCS-Showcase-Header.webp)](https://retroclassicsoftware.gumroad.com/l/pcb-indicator-suite-vol1)
+
 # Retro Classic Software
 ## Premium Digital Art Collections
 
@@ -19,7 +21,22 @@ Our collections combine vintage industrial character, realistic materials, excep
 
 Designed for custom dashboards, audio racks, industrial interfaces, simulators, indie games, and interactive websites.
 
-Volume 1 is preparing for release as **Pay What You Want ($0+)**, allowing creators to experience the quality of our digital artwork in their own projects.
+Volume 1 is available as **Pay What You Want ($0+)**, allowing creators to experience the quality of our digital artwork in their own projects.
+
+### [DOWNLOAD YOUR COLLECTION — FREE / PAY WHAT YOU WANT](https://retroclassicsoftware.gumroad.com/l/pcb-indicator-suite-vol1)
+
+### Collection at a Glance
+
+| Collection Specification | Included |
+|---|---:|
+| Component families | 96 |
+| Transparent PNG assets | 560 |
+| Script-free SVG companions | 96 |
+| Visual editions | 2 |
+| Commercial and personal use | Included |
+| Mandatory attribution | None |
+| Royalties | None |
+| Price | Free — Pay What You Want |
 
 ### Featured Boards
 
@@ -35,31 +52,43 @@ Additional collections featuring tactical black, Bakelite amber-brown, crimson r
 - Faceted glass jewel indicators
 - Multi-segment LED bar graphs
 - Vintage dome LEDs
-- Multi-band resistors with independent color masks
+- Multi-band resistors
 - Integrated circuits and electronic hardware
 - Capacitors and bridge rectifiers
-- Registered component layers and neutral editing bases
+- Registered component layers and masks where applicable
 
 ### Engineered for Developers
 
 - Straight-alpha RGBA8 sRGB transparent PNG assets
-- Registered layers with consistent canvas dimensions
+- Native-resolution artwork
+- Registered layers with consistent canvas dimensions where applicable
 - Script-free SVG engineering companions
 - Measured artwork geometry and placement information
-- Structured JSON engineering manifests
+- Structured JSON engineering manifests and schemas
 - Component identification and native pixel dimensions
+- Complete circuit board artwork
 - Enlarged black-and-white inspection proof sheets
-- Per-file SHA-256 integrity verification
+- SHA-256 integrity verification
 
 Our artwork is designed to support creative flexibility, allowing developers to build distinctive interfaces rather than rely on generic visual templates.
 
 These assets are intended for digital visualization and interface design, not physical electronic fabrication or calibrated instrumentation.
 
+### Licensing
+
+Commercial and personal use in finished end products is permitted under the accompanying collection license.
+
+No mandatory attribution. No royalties.
+
+Standalone redistribution or resale of the original asset collection is not permitted.
+
+Please refer to the license included with your download for complete terms.
+
 ### Downloads & Links
 
-- **Volume 1 — Olive & Cobalt Edition:** Preparing for release as Pay What You Want ($0+), following final archive verification.
-- **[GitHub Releases](../../releases):** Download availability and release updates.
-- **Gumroad:** Storefront link coming soon.
+- **[Download Volume 1 — Olive & Cobalt Edition](https://retroclassicsoftware.gumroad.com/l/pcb-indicator-suite-vol1):** Available now as Pay What You Want ($0+).
+- **[GitHub Releases](https://github.com/RetroClassicSoftwareArt/PCB-Jewel-Indicator-Suite/releases):** Release information and updates.
+- **[Gumroad Storefront](https://retroclassicsoftware.gumroad.com/):** Customer downloads and voluntary payments.
 - **Studio Home:** [retroclassicsoftware.com](https://retroclassicsoftware.com)
 - **Support & Inquiries:** [sysop@retroclassicsoftware.com](mailto:sysop@retroclassicsoftware.com)
 
@@ -140,11 +169,25 @@ From the warmth of aged hardwood to the precision of machined brass and the glow
 
 ---
 
+## Our Creative Community
+
+**Bend it. Break it. Twist it. Jump on it.**
+
+Download our artwork. Explore its possibilities. Put it to work in your own creative projects.
+
+Your feedback helps us all build better products for the entire creative community.
+
+We welcome constructive feedback, suggestions, and examples of how our artwork is being used.
+
+### [Get Your Free Collection](https://retroclassicsoftware.gumroad.com/l/pcb-indicator-suite-vol1)
+
+---
+
 ## Connect With Us
 
 - **Website:** [retroclassicsoftware.com](https://retroclassicsoftware.com)
-- **Downloads:** [GitHub Releases](../../releases)
-- **Gumroad:** Storefront link coming soon.
+- **Release Information:** [GitHub Releases](https://github.com/RetroClassicSoftwareArt/PCB-Jewel-Indicator-Suite/releases)
+- **Gumroad:** [Retro Classic Software Storefront](https://retroclassicsoftware.gumroad.com/)
 - **Support & Business Inquiries:** [sysop@retroclassicsoftware.com](mailto:sysop@retroclassicsoftware.com)
 
 ---
@@ -152,4 +195,3 @@ From the warmth of aged hardwood to the precision of machined brass and the glow
 Copyright © 2026 Retro Classic Software LLC.
 
 All rights reserved to the extent permitted by applicable law. Individual downloadable collections are governed by their accompanying license terms.
-
